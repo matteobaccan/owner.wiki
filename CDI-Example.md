@@ -16,6 +16,7 @@ public interface Config extends org.aeonbits.owner.Config {
     String url();
 }
 ```
+Note that we have used the WildFly variable ${jboss.server.data.dir} to specify the data directory.  This is only appropriate for WildFly.  
 ### ConfigProvider.java
 ```java
 import javax.enterprise.inject.Produces;
