@@ -1,5 +1,2 @@
-Welcome to the owner wiki!
+# Examples
 
-This wiki is publicly modifiable by all GitHub users. 
-
-Feel free to contribute.
