@@ -1,4 +1,4 @@
-# How to Integrate with CDI
+# How to Integrate with JEE CDI
 
 The following is how to integrate Owner with CDI. 
 
