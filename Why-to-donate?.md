@@ -1,4 +1,4 @@
-Thanks for reading this.
+Hi. Thanks for reading this.
 
 I'm Luigi Viggiano, the maintainer of the OWNER project. 
 I started this project because I thought this little library can be useful to others. The entire code base has been developed in my spare time, and without any economical support; this software is released to everyone, free of charge, and this will never change. I am happy to see that many people adopted it and congratulate for the work I've done.
